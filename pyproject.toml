@@ -12,7 +12,11 @@ dependencies = [
     "matplotlib",
     "pandas==2.*",
     "more_itertools",
-    "tabulate"
+    "tabulate",
+    "gensim",
+    "scikit-learn",
+    "wordcloud",
+    "umap-learn",
 ]
 
 [dependency-groups]
