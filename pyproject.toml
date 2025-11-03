@@ -17,6 +17,7 @@ dependencies = [
     "scikit-learn",
     "wordcloud",
     "umap-learn",
+    "nltk"
 ]
 
 [dependency-groups]
